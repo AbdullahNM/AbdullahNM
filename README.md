@@ -1,16 +1,23 @@
-## Hi there 👋
+# Abdullah Merchant
 
-<!--
-**AbdullahNM/AbdullahNM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer interested in infrastructure, distributed systems and developer tooling.
 
-Here are some ideas to get you started:
+I enjoy building things, exploring how systems work beneath their abstractions, and experimenting with new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of interest
+
+- Distributed systems and networking
+- Cloud-native infrastructure and automation
+- Programming languages and developer tools
+- AI agents and orchestration
+- Applied cryptography and security
+
+## Projects
+
+- [Lab Assistant](https://github.com/AbdullahNM/cf_ai_labs_assistant) — An AI-powered assistant for infrastructure documentation and runbooks.
+
+## Tools I work with
+
+Go · Python · C++ · Kubernetes · Terraform · Linux
+
+[LinkedIn](https://linkedin.com/in/abdullahnm)
